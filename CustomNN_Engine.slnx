@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CustomNN_Engine/CustomNN_Engine.vcxproj" Id="8bb55f8f-eba1-4821-b0a9-889bb74ac135" />
+</Solution>
